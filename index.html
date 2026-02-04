@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>Data Engineering Portfolio</h1>
+        <p class="tagline">Building scalable pipelines and AI‑ready data products</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a data engineer specializing in pipeline architecture,
+            marketing attribution, AI‑ready data products and modern DevOps
+            practices.  My experience spans Snowflake, Databricks, dbt,
+            Airflow, Kubernetes and more.  I design and deliver high‑volume
+            pipelines, support data‑science teams with clean datasets, manage
+            CI/CD and champion security and compliance.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Core Competencies</h2>
+        <table class="skills-table">
+            <tr>
+                <th>Area</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>Pipeline Architecture</td>
+                <td>Design and build high‑throughput pipelines between Snowflake and Databricks using PySpark, dbt and Airflow to solve marketing attribution and targeting challenges.</td>
+            </tr>
+            <tr>
+                <td>Reporting &amp; Data Science Enablement</td>
+                <td>Manage BI reporting suites and deliver new data products; provide engineered datasets for data‑science models and AI‑ready features.</td>
+            </tr>
+            <tr>
+                <td>Best Practices &amp; CI/CD</td>
+                <td>Champion coding standards and implement robust CI/CD pipelines using Git and Tekton to ensure reliable and repeatable deployments.</td>
+            </tr>
+            <tr>
+                <td>Production Deployment</td>
+                <td>Containerize data‑science models and API ingestion pipelines on OpenShift/Kubernetes; manage secrets, network routes and orchestration.</td>
+            </tr>
+            <tr>
+                <td>SQL &amp; Data Quality</td>
+                <td>Write advanced SQL using window functions, CTEs and flatten for UAT, data anomaly detection and pipeline bug fixes.</td>
+            </tr>
+            <tr>
+                <td>Security &amp; Compliance</td>
+                <td>Integrate automated code‑quality and vulnerability scanning (SonarQube) into pipelines and collaborate with InfoSec on audits and remediation.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="projects">
+        <h2>Selected Projects</h2>
+        <div class="project">
+            <h3>Marketing Attribution Pipeline</h3>
+            <ul>
+                <li><strong>Problem:</strong> unify online/offline interactions across channels for accurate conversion attribution.</li>
+                <li><strong>Solution:</strong> built a high‑volume pipeline connecting Snowflake and Databricks using PySpark, dbt and Airflow; integrated campaign metadata via REST APIs; implemented SCD management and automated data quality checks.</li>
+                <li><strong>Impact:</strong> delivered near‑real‑time attribution reports, improved pipeline runtime by 40% and reduced manual reconciliation.</li>
+            </ul>
+        </div>
+        <div class="project">
+            <h3>AI‑Ready Data &amp; Data‑Science Enablement</h3>
+            <ul>
+                <li><strong>Problem:</strong> fragmented datasets hindered model development for churn and lifetime value.</li>
+                <li><strong>Solution:</strong> defined feature specs, built dbt models, implemented data contracts and unit tests, and created notebooks demonstrating feature consumption.</li>
+                <li><strong>Impact:</strong> provided clean, versioned datasets that accelerated model development and improved churn predictions.</li>
+            </ul>
+        </div>
+        <div class="project">
+            <h3>CI/CD &amp; Production Deployment of ML APIs</h3>
+            <ul>
+                <li><strong>Problem:</strong> manual model deployments lacked repeatability and security.</li>
+                <li><strong>Solution:</strong> implemented Tekton pipelines with Git; integrated SonarQube scans; containerized models and deployed to Red Hat OpenShift with secrets management and autoscaling.</li>
+                <li><strong>Impact:</strong> reduced deployment time from days to hours and ensured InfoSec compliance.</li>
+            </ul>
+        </div>
+        <div class="project">
+            <h3>SQL Quality Assurance &amp; Data Migration</h3>
+            <ul>
+                <li><strong>Problem:</strong> data migrations introduced anomalies and lacked systematic testing.</li>
+                <li><strong>Solution:</strong> wrote advanced SQL tests with window functions and CTEs; built anomaly detection scripts comparing source and target tables.</li>
+                <li><strong>Impact:</strong> detected critical migration bugs and increased confidence in pipeline releases.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>
+            Interested in collaborating or learning more about my work?  Reach out
+            via GitHub Issues or connect with me on <a href="#" target="_blank" rel="noopener">LinkedIn</a> (replace with your profile).  I am always open to discussing data‑engineering challenges and opportunities.
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; <script>document.write(new Date().getFullYear());</script> Data Engineering Portfolio. All rights reserved.</p>
+    </footer>
+</body>
+</html>
